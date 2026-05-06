@@ -1,0 +1,5 @@
+int(input("first friends birthday: "))
+int(input("second friends birthday: "))
+int(input("third friends birthday: "))
+int(input("fourth friends birthday: "))
+int(input("fifth friends birthday: "))
